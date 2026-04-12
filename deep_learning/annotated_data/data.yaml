@@ -1,0 +1,12 @@
+train: C:\Users\Shach\PycharmProjects\dendrite_project\final_project\deep_learning\annotated_data\train\images
+val: C:\Users\Shach\PycharmProjects\dendrite_project\final_project\deep_learning\annotated_data\valid\images
+
+nc: 1
+names: ['dendrite']
+
+roboflow:
+  workspace: s-workspace-f6h4r
+  project: my-first-project-yan0s
+  version: 10
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/s-workspace-f6h4r/my-first-project-yan0s/dataset/10
