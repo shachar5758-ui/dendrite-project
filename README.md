@@ -1,11 +1,15 @@
-# Dendrite Segmentation — Final Project
+# Dendrite Segmentation — Deep Learning vs Classical CV
 
-Morphological segmentation of lithium dendrites from SEM images.
-Two approaches are implemented and compared:
-- **Approach A:** YOLOv8n-seg (deep learning)
-- **Approach B:** Classical CV pipeline (top-hat → CLAHE → bilateral filter → brightness + Sobel segmentation → morphological reconstruction → watershed)
+Morphological segmentation of lithium dendrites from SEM (scanning electron microscope) images, comparing a trained **YOLOv8n-seg** model against a hand-built **classical computer-vision pipeline**.
+
+**Key result:** across the evaluated images, YOLO segmentation roughly **doubled** the classical pipeline's accuracy (IoU ≈ 0.8 vs ≈ 0.4, Dice ≈ 0.9 vs ≈ 0.55; full per-image table in `results/metrics/metrics_table.csv`). The classical pipeline stays competitive on high-contrast images and needs no training data, which is exactly the trade-off this project measures.
+
+**Stack:** Python, Ultralytics YOLOv8, OpenCV, Roboflow (annotation), Google Colab (training).
+
+**What this shows:** end-to-end ML work — data annotation, training, inference, quantitative evaluation (IoU/Dice) and an honest baseline comparison instead of a model in isolation.
 
 ---
+
 
 ## Project structure
 
