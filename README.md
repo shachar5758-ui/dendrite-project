@@ -4,6 +4,8 @@ Morphological segmentation of lithium dendrites from SEM (scanning electron micr
 
 **Key result:** across the evaluated images, YOLO segmentation roughly **doubled** the classical pipeline's accuracy (IoU ≈ 0.8 vs ≈ 0.4, Dice ≈ 0.9 vs ≈ 0.55; full per-image table in `results/metrics/metrics_table.csv`). The classical pipeline stays competitive on high-contrast images and needs no training data, which is exactly the trade-off this project measures.
 
+**▶ [Watch the demo video](dendrite_demo.mp4)** — a walkthrough of the project and results.
+
 **Stack:** Python, Ultralytics YOLOv8, OpenCV, Roboflow (annotation), Google Colab (training).
 
 **What this shows:** end-to-end ML work — data annotation, training, inference, quantitative evaluation (IoU/Dice) and an honest baseline comparison instead of a model in isolation.
